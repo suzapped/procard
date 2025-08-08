@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #218380;
+    padding: 70px 30px;
+}
+.innersection{
+    background-color: #2ec4b6;
+    max-width: 600px;
+    align-content: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 50px;
+    border-radius: 15px;
+}
+img{
+    max-width: 120px;
+    border-radius: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+h1{
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    padding: 20px 0px 10px 0px;
+}
+h3{
+    text-align: center;
+    font-size: 18px;
+    color: #a15757;
+}
+p{
+    text-align: center;
+    line-height: 30px;
+    font-size: 18px;
+    color: #fff;
+    padding: 20px 0px 30px 0px;
+}
+.bttns{
+    display: flex;
+    flex-direction: column;
+    row-gap: 15px;
+    align-items: center;
+}
+button{
+    width: 100%;
+    min-width: 550px;
+    padding: 20px 50px;
+    margin: 0 auto;
+    background-color: #a15757;
+    border-radius: 10px;
+    border-style: none;   
+    font-size: 16px;
+    color: #fff; 
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #a15757a1;
+}
+
+@media (max-width: 359px){
+    button {
+    min-width: 200px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 360px) and (max-width: 479px) {
+    button {
+    min-width: 250px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 545px) {
+    button {
+    min-width: 350px;
+  }
+}
+
+@media (min-width: 546px) and (max-width: 700px) {
+    button {
+    min-width: 400px;
+  }
+}
